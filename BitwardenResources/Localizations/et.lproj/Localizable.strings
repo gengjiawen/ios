@@ -28,7 +28,7 @@
 "FolderCreated" = "Uus kaust on loodud.";
 "FolderDeleted" = "Kaust on kustutatud.";
 "FolderNone" = "Kaust puudub";
-"Folders" = "Kaustad";
+"Folders" = "Folders";
 "FolderUpdated" = "Kaust on uuendatud.";
 "MyFolder" = "My folder";
 "MyFolders" = "My folders";
@@ -263,11 +263,11 @@
 "IconsUrl" = "Ikoonide serveri URL";
 "AutofillWithBitwarden" = "Automaattäide Bitwardeniga";
 /* Section header and screen title for viewing/managing a cipher's collections. */
-"Collections" = "Kogumikud";
+"Collections" = "Collections";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
 "SharedFolders" = "Shared folders";
 /* Empty state message shown when a collection has no items. */
-"NoItemsCollection" = "Selles kogus pole ühtegi üksust";
+"NoItemsCollection" = "There are no items in this collection";
 /* Empty state message shown when a shared folder has no items. */
 "ThereAreNoItemsInThisSharedFolder" = "There are no items in this shared folder";
 "NoItemsFolder" = "Selles kaustas pole ühtegi üksust";
@@ -327,7 +327,7 @@
 "MoveDown" = "Nihuta alla";
 "MoveUp" = "Nihuta üles";
 /* Empty state message on the Collections screen shown when a user has no collections. */
-"NoCollectionsToList" = "Puuduvad kollektsioonid, mida kuvada.";
+"NoCollectionsToList" = "There are no collections to list.";
 /* Empty state message on the Shared folders screen shown when a user has no shared folders. */
 "ThereAreNoSharedFoldersToList" = "There are no shared folders to list.";
 "MovedItemToOrg" = "%1$@ teisaldati %2$@'sse.";
@@ -338,15 +338,15 @@
 "Share" = "Jaga";
 "ShareAll" = "Jaga kõiki";
 /* Overflow menu item and screen title on the Move screen shown when the "vfo1-foundation" feature flag is disabled; superseded by "Move" when enabled. */
-"MoveToOrganization" = "Teisalda organisatsiooni";
-/* Empty state message shown when a user has no vaults available to move an item into. */
+"MoveToOrganization" = "Move to Organization";
+/* Empty state message shown when a user has no vaults available to move an item into, when the "vfo1-foundation" feature flag is enabled. */
 "NoVaultsToList" = "No vaults to list.";
 /* Empty state message shown when a user has no organizations available to move an item into, when the "vfo1-foundation" feature flag is disabled. */
-"NoOrgsToList" = "Puuduvad organisatsioonid, mida kuvada.";
-/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization. */
+"NoOrgsToList" = "No organizations to list.";
+/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization, when the "vfo1-foundation" feature flag is enabled. */
 "ChooseAVaultThatYouWishToMoveThisItemToDescriptionLong" = "Choose a vault that you wish to move this item to. Moving to another vault transfers ownership of the item to that organization. You will no longer be the direct owner of this item once it has been moved.";
 /* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination organization, when the "vfo1-foundation" feature flag is disabled. */
-"MoveToOrgDesc" = "Vali organisatsioon, kuhu soovid seda kirjet teisaldada. Teisaldamisega saab kirje omanikuks organisatsioon. Pärast kirje teisaldamist ei ole sa enam selle otsene omanik.";
+"MoveToOrgDesc" = "Choose an organization that you wish to move this item to. Moving to an organization transfers ownership of the item to that organization. You will no longer be the direct owner of this item once it has been moved.";
 "NumberOfWords" = "Sõnade arv";
 "Passphrase" = "Paroolifraas";
 "WordSeparator" = "Sõna eraldaja";
@@ -850,7 +850,7 @@
 "YouMayNeedToEnableDevicePasscodeOrBiometrics" = "Võimalik, et peate lubama seadme pääsukoodi või biomeetrilised andmed.";
 "StartImportCXFDescriptionLong" = "Importige paroolid, pääsukoodid, krediitkaardid ja isikuandmed teisest paroolihaldurist.\n\nTeie andmeid **ei** kustutata teie eelmiselt teenusepakkujalt.";
 "ImportPasswords" = "Impordi paroolid";
-"ImportingEllipsis" = "Importimine…";
+"ImportingEllipsis" = "Importimine...";
 "AreYouSureYouWantToCancelTheImportProcessQuestionMark" = "Kas olete kindel, et soovite importimise tühistada?";
 "ImportFailed" = "Importimine ebaõnnestus";
 "ThereWasAnIssueImportingAllOfYourPasswordsNoDataWasDeleted" = "Kõigi teie paroolide importimisel tekkis probleem.\n\nÜhtegi andmeid ei kustutatud.";
@@ -890,7 +890,7 @@
 "PersonalDetails" = "Isikuandmed";
 "ContactInfo" = "Kontaktinfo";
 "Identification" = "Tuvastamine";
-"Owner" = "Omanik";
+"Owner" = "Owner";
 "VerifyYourIdentity" = "Kinnitage oma identiteet";
 "ThisOperationIsNotAllowedOnThisAccount" = "This operation is not allowed on this account";
 "AnErrorOccurredWhileTryingToLockTheCurrentUser" = "An error occurred while trying to lock the current user";
@@ -908,13 +908,13 @@
 "ShowMore" = "Näita rohkem";
 "ShowLess" = "Näita vähem";
 "ItemNameX" = "Üksuse nimi %1$@";
-"OwnerX" = "Omanik: %1$@";
+"OwnerX" = "Owner, %1$@";
 "VaultX" = "Vault, %1$@";
 /* VoiceOver accessibility label for a collection the item belongs to. */
-"CollectionX" = "Kogu: %1$@";
+"CollectionX" = "Collection, %1$@";
 /* VoiceOver accessibility label for a shared folder the item belongs to. */
 "SharedFolderX" = "Shared folder, %1$@";
-"FolderX" = "Kaust: %1$@";
+"FolderX" = "Folder, %1$@";
 "MyFolderX" = "My folder, %1$@";
 "ItemXOfY" = "Üksus %1$@ / %2$@";
 "ViewRecordedLogs" = "Vaata salvestatud logisid";
@@ -1085,6 +1085,7 @@
 "ArchivingItemsIsAPremiumFeatureDescriptionLong" = "Üksuste arhiveerimine on Premium funktsioon. Teie praegune plaan ei hõlma sellele funktsioonile juurdepääsu.";
 "AddingAttachmentsIsAPremiumFeatureDescriptionLong" = "Manuste lisamine on Premium funktsioon. Teie praegune plaan ei hõlma sellele funktsioonile juurdepääsu.";
 "UpgradeToPremium" = "Uuenda versioonile Premium";
+"ExplorePremium" = "Explore Premium";
 "ThisItemIsArchived" = "See üksus on arhiveeritud.";
 "YourPremiumSubscriptionEnded" = "Teie Premium tellimus lõppes";
 "YourPremiumSubscriptionEndedArchiveDescriptionLong" = "Juurdepääsu taastamiseks oma arhiivile taaskäivitage Premium tellimus. Kui muudate enne taaskäivitamist arhiveeritud üksuse üksikasju, teisaldatakse see teie varahoidlasse tagasi.";
@@ -1308,3 +1309,5 @@
 "ForYourSecurityDontShareOrSendDescriptionLong" = "Eksporditav fail sisaldab hoidla sisu, mis on krüpteeringuta. Seda faili ei tohiks kaua käidelda ning mitte mingil juhul ebaturvaliselt saata (näiteks e-postiga). Kustuta see koheselt pärast kasutamist.";
 /* Primary button on the generator screen that opens the add login screen, prefilled with the generated value. */
 "CreateLogin" = "Create login";
+/* Message on the set up unlock screen during account setup, when only biometric unlock is offered. */
+"SetUpBiometricsToQuicklyAccessDescriptionLong" = "Set up biometrics to quickly access your vault and autofill your logins. Go to Settings for additional unlock options.";

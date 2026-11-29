@@ -28,7 +28,7 @@
 "FolderCreated" = "Folder baru telah dibuat.";
 "FolderDeleted" = "Folder dihapus.";
 "FolderNone" = "Tidak Ada Folder";
-"Folders" = "Folder";
+"Folders" = "Folders";
 "FolderUpdated" = "Folder disimpan";
 "MyFolder" = "Folder saya";
 "MyFolders" = "Folder-folder saya";
@@ -136,7 +136,7 @@
 "ItemUpdated" = "Item disimpan";
 "Submitting" = "Mengirim…";
 "Syncing" = "Menyinkronkan…";
-"SyncingLogins" = "Menyinkronkan login…";
+"SyncingLogins" = "Menyinkronkan login...";
 "SyncingComplete" = "Sinkronisasi selesai";
 "TouchID" = "Touch ID";
 "TwoStepLogin" = "Login dua langkah";
@@ -263,11 +263,11 @@
 "IconsUrl" = "URL Server Ikon";
 "AutofillWithBitwarden" = "Isi Otomatis dengan Bitwarden";
 /* Section header and screen title for viewing/managing a cipher's collections. */
-"Collections" = "Koleksi";
+"Collections" = "Collections";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
 "SharedFolders" = "Folder bersama";
 /* Empty state message shown when a collection has no items. */
-"NoItemsCollection" = "Tidak ada item dalam koleksi ini";
+"NoItemsCollection" = "There are no items in this collection";
 /* Empty state message shown when a shared folder has no items. */
 "ThereAreNoItemsInThisSharedFolder" = "Tidak ada item di folder bersama ini";
 "NoItemsFolder" = "Tidak ada item di folder ini";
@@ -327,7 +327,7 @@
 "MoveDown" = "Pindah ke bawah";
 "MoveUp" = "Naik ke Atas";
 /* Empty state message on the Collections screen shown when a user has no collections. */
-"NoCollectionsToList" = "Tidak ada koleksi yang akan ditampilkan.";
+"NoCollectionsToList" = "There are no collections to list.";
 /* Empty state message on the Shared folders screen shown when a user has no shared folders. */
 "ThereAreNoSharedFoldersToList" = "Tidak ada folder bersama untuk ditampilkan.";
 "MovedItemToOrg" = "%1$@ dipindahkan ke %2$@.";
@@ -338,15 +338,15 @@
 "Share" = "Bagikan";
 "ShareAll" = "Bagikan semua";
 /* Overflow menu item and screen title on the Move screen shown when the "vfo1-foundation" feature flag is disabled; superseded by "Move" when enabled. */
-"MoveToOrganization" = "Pindah ke Organisasi";
-/* Empty state message shown when a user has no vaults available to move an item into. */
+"MoveToOrganization" = "Move to Organization";
+/* Empty state message shown when a user has no vaults available to move an item into, when the "vfo1-foundation" feature flag is enabled. */
 "NoVaultsToList" = "Tidak ada brankas untuk ditampilkan.";
 /* Empty state message shown when a user has no organizations available to move an item into, when the "vfo1-foundation" feature flag is disabled. */
-"NoOrgsToList" = "Tidak ada organisasi untuk dicantumkan.";
-/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization. */
+"NoOrgsToList" = "No organizations to list.";
+/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization, when the "vfo1-foundation" feature flag is enabled. */
 "ChooseAVaultThatYouWishToMoveThisItemToDescriptionLong" = "Pilih brankas yang ingin Anda pindahkan item ini. Memindahkan ke brankas lain akan mentransfer kepemilikan item ke organisasi tersebut. Anda tidak akan lagi menjadi pemilik langsung item ini setelah dipindahkan.";
 /* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination organization, when the "vfo1-foundation" feature flag is disabled. */
-"MoveToOrgDesc" = "Pilih sebuah organisasi yang Anda inginkan untuk memindahkan item ini. Memindahkan berarti menyerahkan kepemilikan item kepada organisasi tersebut. Anda tidak akan lagi menjadi pemilik item ini.";
+"MoveToOrgDesc" = "Choose an organization that you wish to move this item to. Moving to an organization transfers ownership of the item to that organization. You will no longer be the direct owner of this item once it has been moved.";
 "NumberOfWords" = "Jumlah kata";
 "Passphrase" = "Frasa Sandi";
 "WordSeparator" = "Pemisah kata";
@@ -434,7 +434,7 @@
 "CurrentAccessCount" = "Hitungan akses saat ini";
 "RemovePassword" = "Hapus Kata Sandi";
 "AreYouSureRemoveSendPassword" = "Anda yakin ingin menghapus kata sandi?";
-"RemovingSendPassword" = "Menghapus kata sandi…";
+"RemovingSendPassword" = "Menghapus kata sandi...";
 "SendPasswordRemoved" = "Sandi dihapus";
 "CopyLink" = "Salin Tautan";
 "ShareLink" = "Membagikan tautan";
@@ -491,7 +491,7 @@
 "InvalidVerificationCode" = "Kode verifikasi tidak valid.";
 "SendCode" = "Kirim Kode";
 "SendingCode" = "Mengirim kode";
-"Verifying" = "Memverifikasi…";
+"Verifying" = "Memverifikasi...";
 "ResendCode" = "Kirim ulang kode";
 "EnterTheVerificationCodeThatWasSentToYourEmail" = "Masukkan kode verifikasi yang dikirim ke email anda";
 "SubmitCrashLogs" = "Kirim catatan kerusakan";
@@ -850,7 +850,7 @@
 "YouMayNeedToEnableDevicePasscodeOrBiometrics" = "Anda mungkin perlu mengaktifkan kode sandi atau biometrik perangkat.";
 "StartImportCXFDescriptionLong" = "Impor sandi, kunci sandi, kartu kredit, dan informasi identitas pribadi apa pun dari pengelola sandi lain.\n\nData Anda **tidak** akan dihapus dari penyedia sebelumnya.";
 "ImportPasswords" = "Impor sandi";
-"ImportingEllipsis" = "Mengimpor…";
+"ImportingEllipsis" = "Mengimpor...";
 "AreYouSureYouWantToCancelTheImportProcessQuestionMark" = "Anda yakin ingin membatalkan proses impor?";
 "ImportFailed" = "Impor gagal";
 "ThereWasAnIssueImportingAllOfYourPasswordsNoDataWasDeleted" = "Terjadi masalah saat mengimpor semua sandi Anda.\n\nTidak ada data yang dihapus.";
@@ -890,7 +890,7 @@
 "PersonalDetails" = "Rincian pribadi";
 "ContactInfo" = "Info kontak";
 "Identification" = "Identifikasi";
-"Owner" = "Pemilik";
+"Owner" = "Owner";
 "VerifyYourIdentity" = "Verifikasikan identitas Anda";
 "ThisOperationIsNotAllowedOnThisAccount" = "Operasi ini tidak diizinkan pada akun ini";
 "AnErrorOccurredWhileTryingToLockTheCurrentUser" = "Terjadi kesalahan saat mencoba mengunci pengguna saat ini";
@@ -908,10 +908,10 @@
 "ShowMore" = "Lihat selengkapnya";
 "ShowLess" = "Lihat lebih sedikit";
 "ItemNameX" = "Nama item, %1$@";
-"OwnerX" = "Pemilik, %1$@";
+"OwnerX" = "Owner, %1$@";
 "VaultX" = "Brankas, %1$@";
 /* VoiceOver accessibility label for a collection the item belongs to. */
-"CollectionX" = "Koleksi, %1$@";
+"CollectionX" = "Collection, %1$@";
 /* VoiceOver accessibility label for a shared folder the item belongs to. */
 "SharedFolderX" = "Folder bersama, %1$@";
 "FolderX" = "Folder, %1$@";
@@ -1048,7 +1048,7 @@
 "DefaultX" = "Standar (%1$@)";
 "UpdateYourEncryptionSettings" = "Perbarui pengaturan enkripsi Anda";
 "TheNewRecommendedEncryptionSettingsDescriptionLong" = "Rekomendasi pengaturan enkripsi baru akan meningkatkan keamanan akun Anda. Masukkan sandi utama untuk memperbarui sekarang.";
-"Updating" = "Memperbarui…";
+"Updating" = "Memperbarui...";
 "EncryptionSettingsUpdated" = "Pengaturan enkripsi diperbarui";
 "IntroducingArchive" = "Memperkenalkan Arsip";
 "KeepYtemsYouDontNeedRightNowSafeButOutOfSight" = "Simpan item yang belum Anda perlukan dengan aman tanpa terlihat.";
@@ -1085,6 +1085,7 @@
 "ArchivingItemsIsAPremiumFeatureDescriptionLong" = "Mengarsipkan item adalah fitur Premium. Paket Anda saat ini tidak termasuk akses ke fitur ini.";
 "AddingAttachmentsIsAPremiumFeatureDescriptionLong" = "Menambahkan lampiran adalah fitur Premium. Paket Anda saat ini tidak mencakup akses ke fitur ini.";
 "UpgradeToPremium" = "Tingkatkan ke premium";
+"ExplorePremium" = "Explore Premium";
 "ThisItemIsArchived" = "Item ini diarsipkan.";
 "YourPremiumSubscriptionEnded" = "Langganan Premium Anda telah berakhir";
 "YourPremiumSubscriptionEndedArchiveDescriptionLong" = "Untuk memulihkan akses ke arsip, aktifkan kembali langganan Premium Anda. Jika Anda mengedit detail untuk item yang diarsipkan sebelum berlangganan, item tersebut akan dipindahkan kembali ke brankas Anda.";
@@ -1308,3 +1309,5 @@
 "ForYourSecurityDontShareOrSendDescriptionLong" = "Ekspor ini berisi data vault Anda dalam format yang tidak dienkripsi. Anda tidak boleh menyimpan atau mengirim file yang diekspor melalui saluran yang tidak aman (seperti emel). Hapus segera setelah Anda selesai menggunakannya.";
 /* Primary button on the generator screen that opens the add login screen, prefilled with the generated value. */
 "CreateLogin" = "Buat login";
+/* Message on the set up unlock screen during account setup, when only biometric unlock is offered. */
+"SetUpBiometricsToQuicklyAccessDescriptionLong" = "Set up biometrics to quickly access your vault and autofill your logins. Go to Settings for additional unlock options.";

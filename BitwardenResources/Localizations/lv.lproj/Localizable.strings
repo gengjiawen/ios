@@ -28,7 +28,7 @@
 "FolderCreated" = "Izveidota jauna mape.";
 "FolderDeleted" = "Mape izdzēsta.";
 "FolderNone" = "Nav mapes";
-"Folders" = "Mapes";
+"Folders" = "Folders";
 "FolderUpdated" = "Mape atjaunota.";
 "MyFolder" = "Mana mape";
 "MyFolders" = "Manas mapes";
@@ -136,7 +136,7 @@
 "ItemUpdated" = "Vienums atjaunināts.";
 "Submitting" = "Iesniedz…";
 "Syncing" = "Vienādo…";
-"SyncingLogins" = "Sinhronizē pieteikšanās vienumus…";
+"SyncingLogins" = "Sinhronizē pieteikšanās vienumus...";
 "SyncingComplete" = "Sinhronizēšana pabeigta";
 "TouchID" = "Touch ID";
 "TwoStepLogin" = "Divpakāpju pieteikšanās";
@@ -263,11 +263,11 @@
 "IconsUrl" = "Ikonu servera URL";
 "AutofillWithBitwarden" = "Automātiski aizpildīt ar Bitwarden";
 /* Section header and screen title for viewing/managing a cipher's collections. */
-"Collections" = "Krājumi";
+"Collections" = "Collections";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
 "SharedFolders" = "Kopīgotās mapes";
 /* Empty state message shown when a collection has no items. */
-"NoItemsCollection" = "Šajā krājumā nav vienumu";
+"NoItemsCollection" = "There are no items in this collection";
 /* Empty state message shown when a shared folder has no items. */
 "ThereAreNoItemsInThisSharedFolder" = "Šajā kopīgotajā mapē nav vienumu";
 "NoItemsFolder" = "Šajā mapē nav vienumu";
@@ -327,7 +327,7 @@
 "MoveDown" = "Pārvietot uz leju";
 "MoveUp" = "Pārvietot uz augšu";
 /* Empty state message on the Collections screen shown when a user has no collections. */
-"NoCollectionsToList" = "Nav krājumu, ko parādīt.";
+"NoCollectionsToList" = "There are no collections to list.";
 /* Empty state message on the Shared folders screen shown when a user has no shared folders. */
 "ThereAreNoSharedFoldersToList" = "Nav kopīgotu mapju, ko uzskaitīt.";
 "MovedItemToOrg" = "%1$@ pārvietots uz %2$@.";
@@ -338,15 +338,15 @@
 "Share" = "Kopīgot";
 "ShareAll" = "Kopīgot visu";
 /* Overflow menu item and screen title on the Move screen shown when the "vfo1-foundation" feature flag is disabled; superseded by "Move" when enabled. */
-"MoveToOrganization" = "Pārvietot uz apvienību";
-/* Empty state message shown when a user has no vaults available to move an item into. */
+"MoveToOrganization" = "Move to Organization";
+/* Empty state message shown when a user has no vaults available to move an item into, when the "vfo1-foundation" feature flag is enabled. */
 "NoVaultsToList" = "Nav glabātavu, ko uzskaitīt.";
 /* Empty state message shown when a user has no organizations available to move an item into, when the "vfo1-foundation" feature flag is disabled. */
-"NoOrgsToList" = "Nav apvienību, ko parādīt";
-/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization. */
+"NoOrgsToList" = "No organizations to list.";
+/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization, when the "vfo1-foundation" feature flag is enabled. */
 "ChooseAVaultThatYouWishToMoveThisItemToDescriptionLong" = "Jāizvēlas glabātava, uz kuru ir vēlēšanās pārvietot šo vienumu. Pārvietošana uz citu glabātavu nodod vienuma īpašumtiesības tai apvienībai. Tiklīdz vienums būs pārvietots, Tu vairs nebūsi šī vienuma tiešais īpašnieks.";
 /* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination organization, when the "vfo1-foundation" feature flag is disabled. */
-"MoveToOrgDesc" = "Izvēlies apvienību, uz kuru pārvietot šo vienumu. Pārvietošana nodod šī vienuma piederību apvienībai. Tu vairs nebūsi šī vienuma tiešais īpašnieks pēc tā pārvietošanas.";
+"MoveToOrgDesc" = "Choose an organization that you wish to move this item to. Moving to an organization transfers ownership of the item to that organization. You will no longer be the direct owner of this item once it has been moved.";
 "NumberOfWords" = "Vārdu skaits";
 "Passphrase" = "Paroles vārdkopa";
 "WordSeparator" = "Vārdu atdalītājs";
@@ -850,7 +850,7 @@
 "YouMayNeedToEnableDevicePasscodeOrBiometrics" = "Var būt nepieciešams iespējot ierīces piekļuves kodu vai biometriju.";
 "StartImportCXFDescriptionLong" = "Paroļu, piekļuves atslēgu, kredītkaršu un jebkādas personīgās identitātes informācijas ievietošana no cita paroļu pārvaldnieka.\n\nIepriekšējā nodrošinātāja dati **netiks** izdzēsti.";
 "ImportPasswords" = "Ievietot paroles";
-"ImportingEllipsis" = "Ievieto…";
+"ImportingEllipsis" = "Ievieto...";
 "AreYouSureYouWantToCancelTheImportProcessQuestionMark" = "Vai tiešām atcelt ievietošanu?";
 "ImportFailed" = "Ievietošana neizdevās";
 "ThereWasAnIssueImportingAllOfYourPasswordsNoDataWasDeleted" = "Bija sarežģījums ar visu paroļu ievietošanu.\n\nNekādi dati netika izdzēsti.";
@@ -890,7 +890,7 @@
 "PersonalDetails" = "Personiskā informācija";
 "ContactInfo" = "Saziņas informācija";
 "Identification" = "Identifikācija";
-"Owner" = "Īpašnieks";
+"Owner" = "Owner";
 "VerifyYourIdentity" = "Apliecināt savu identitāti";
 "ThisOperationIsNotAllowedOnThisAccount" = "This operation is not allowed on this account";
 "AnErrorOccurredWhileTryingToLockTheCurrentUser" = "An error occurred while trying to lock the current user";
@@ -908,13 +908,13 @@
 "ShowMore" = "Rādīt vairāk";
 "ShowLess" = "Rādīt mazāk";
 "ItemNameX" = "Vienuma nosaukums, %1$@";
-"OwnerX" = "Īpašnieks, %1$@";
+"OwnerX" = "Owner, %1$@";
 "VaultX" = "Glabātava, %1$@";
 /* VoiceOver accessibility label for a collection the item belongs to. */
-"CollectionX" = "Krājums, %1$@";
+"CollectionX" = "Collection, %1$@";
 /* VoiceOver accessibility label for a shared folder the item belongs to. */
 "SharedFolderX" = "Kopīgota mape, %1$@";
-"FolderX" = "Mape, %1$@";
+"FolderX" = "Folder, %1$@";
 "MyFolderX" = "Mana mape, %1$@";
 "ItemXOfY" = "%1$@. vienums no %2$@";
 "ViewRecordedLogs" = "Apskatīt ierakstītos žurnālus";
@@ -1048,7 +1048,7 @@
 "DefaultX" = "Noklusējums (%1$@)";
 "UpdateYourEncryptionSettings" = "Atjaunini savus šifrēšanas iestatījumus";
 "TheNewRecommendedEncryptionSettingsDescriptionLong" = "Jaunie ieteicamie šifrēšanas iestatījumi uzlabos Tava konta drošību. Jāievada sava galvenā parole, lai atjauninātu tagad.";
-"Updating" = "Atjaunina…";
+"Updating" = "Atjaunina...";
 "EncryptionSettingsUpdated" = "Šifrēšanas iestatījumi ir atjaunināti";
 "IntroducingArchive" = "Iepazīstinām ar arhīvu";
 "KeepYtemsYouDontNeedRightNowSafeButOutOfSight" = "Turi vienumus, kas šobrīd nav nepieciešami, drošībā, bet ārpus redzesloka!";
@@ -1085,6 +1085,7 @@
 "ArchivingItemsIsAPremiumFeatureDescriptionLong" = "Vienumu ievietošana arhīvā ir Premium iespēja. Pašreizējais plāns neiekļauj piekļuvi tai.";
 "AddingAttachmentsIsAPremiumFeatureDescriptionLong" = "Pielikumu pievienošana ir Premium iespēja. Pašreizējais plāns neiekļauj piekļuvi tai.";
 "UpgradeToPremium" = "Uzlabot uz Premium";
+"ExplorePremium" = "Explore Premium";
 "ThisItemIsArchived" = "Šis vienums ir ievietots arhīvā.";
 "YourPremiumSubscriptionEnded" = "Tavs Premium abonements beidzās";
 "YourPremiumSubscriptionEndedArchiveDescriptionLong" = "Lai atgūtu piekļuvi savam arhīvam, jāatsāk Premium abonements. Ja pirms atsākšanas tiks labota arhivēta vienuma informācija, tas tiks pārvietots atpakaļ uz glabātavu.";
@@ -1308,3 +1309,5 @@
 "ForYourSecurityDontShareOrSendDescriptionLong" = "Šī izguve satur glabātavas datus nešifrētā veidā. Izgūto datni nevajadzētu glabāt vai sūtīt nedrošos veidos (piemēram, e-pastā). Tā ir jāizdzēš uzreiz pēc izmantošanas.";
 /* Primary button on the generator screen that opens the add login screen, prefilled with the generated value. */
 "CreateLogin" = "Create login";
+/* Message on the set up unlock screen during account setup, when only biometric unlock is offered. */
+"SetUpBiometricsToQuicklyAccessDescriptionLong" = "Set up biometrics to quickly access your vault and autofill your logins. Go to Settings for additional unlock options.";

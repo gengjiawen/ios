@@ -28,7 +28,7 @@
 "FolderCreated" = "Ei ny mappe vart laga.";
 "FolderDeleted" = "Mappa vart fjerna.";
 "FolderNone" = "Inga mappe";
-"Folders" = "Mapper";
+"Folders" = "Folders";
 "FolderUpdated" = "Retta mappa.";
 "MyFolder" = "Mappa mi";
 "MyFolders" = "Mappene mine";
@@ -263,11 +263,11 @@
 "IconsUrl" = "Ikon-tenar-URL";
 "AutofillWithBitwarden" = "Autoutfyll med Bitwarden";
 /* Section header and screen title for viewing/managing a cipher's collections. */
-"Collections" = "Samlingar";
+"Collections" = "Collections";
 /* Section header and screen title for viewing/managing a cipher's shared folders. */
 "SharedFolders" = "Delte mapper";
 /* Empty state message shown when a collection has no items. */
-"NoItemsCollection" = "Det finst ingen element i denne samlinga";
+"NoItemsCollection" = "There are no items in this collection";
 /* Empty state message shown when a shared folder has no items. */
 "ThereAreNoItemsInThisSharedFolder" = "Det finst ingen element i denne delte mappa";
 "NoItemsFolder" = "Det finst ingen element i denne mappa";
@@ -327,7 +327,7 @@
 "MoveDown" = "Flytta ned";
 "MoveUp" = "Flytta opp";
 /* Empty state message on the Collections screen shown when a user has no collections. */
-"NoCollectionsToList" = "Det finst ingen samlingar å liste.";
+"NoCollectionsToList" = "There are no collections to list.";
 /* Empty state message on the Shared folders screen shown when a user has no shared folders. */
 "ThereAreNoSharedFoldersToList" = "Det finst ingen delte mapper å liste.";
 "MovedItemToOrg" = "%1$@ er flytta til %2$@.";
@@ -338,15 +338,15 @@
 "Share" = "Del";
 "ShareAll" = "Del alle";
 /* Overflow menu item and screen title on the Move screen shown when the "vfo1-foundation" feature flag is disabled; superseded by "Move" when enabled. */
-"MoveToOrganization" = "Flytta til samskipnad";
-/* Empty state message shown when a user has no vaults available to move an item into. */
+"MoveToOrganization" = "Move to Organization";
+/* Empty state message shown when a user has no vaults available to move an item into, when the "vfo1-foundation" feature flag is enabled. */
 "NoVaultsToList" = "Ingen kvelv å liste.";
 /* Empty state message shown when a user has no organizations available to move an item into, when the "vfo1-foundation" feature flag is disabled. */
-"NoOrgsToList" = "Det er ingen samskipnader å syna.";
-/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization. */
+"NoOrgsToList" = "No organizations to list.";
+/* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination vault's organization, when the "vfo1-foundation" feature flag is enabled. */
 "ChooseAVaultThatYouWishToMoveThisItemToDescriptionLong" = "Vel eit kvelv du ønskjer å flytte dette elementet til. Å flytte til eit anna kvelv overfører eigarskap av elementet til den organisasjonen. Du vil ikkje lenger vere direkte eigar av dette elementet når det er flytta.";
 /* Footer text on the Move screen explaining that moving an item transfers its ownership to the destination organization, when the "vfo1-foundation" feature flag is disabled. */
-"MoveToOrgDesc" = "Vel ei samskipnad du ynskjer å flytta denne oppføringa til. Ved å flytta ei oppføring til ei samskipnad fører ein eigarskapen til oppføringa til den samskipnaden. Du vil ikkje lenger ha bein eigarskap til denne oppføringa etter ho er flytta.";
+"MoveToOrgDesc" = "Choose an organization that you wish to move this item to. Moving to an organization transfers ownership of the item to that organization. You will no longer be the direct owner of this item once it has been moved.";
 "NumberOfWords" = "Antal ord";
 "Passphrase" = "Passfrase";
 "WordSeparator" = "Orddelar";
@@ -850,7 +850,7 @@
 "YouMayNeedToEnableDevicePasscodeOrBiometrics" = "Du må kanskje aktivere eingspasskode eller biometri.";
 "StartImportCXFDescriptionLong" = "Importer passord, passnøklar, kredittkort, og all personleg identitetsinformasjon frå ein annan passordbehandlar.\n\nDine data vil **ikkje** bli sletta frå din tidlegare leverandør.";
 "ImportPasswords" = "Importer passord";
-"ImportingEllipsis" = "Importerer…";
+"ImportingEllipsis" = "Importerer...";
 "AreYouSureYouWantToCancelTheImportProcessQuestionMark" = "Er du sikker på at du vil avbryte importprosessen?";
 "ImportFailed" = "Import feila";
 "ThereWasAnIssueImportingAllOfYourPasswordsNoDataWasDeleted" = "Det oppstod eit problem under importeringa av alle passorda dine.\n\nIngen data blei sletta.";
@@ -890,7 +890,7 @@
 "PersonalDetails" = "Personlege detaljar";
 "ContactInfo" = "Kontaktinfo";
 "Identification" = "Identifikasjon";
-"Owner" = "Eigar";
+"Owner" = "Owner";
 "VerifyYourIdentity" = "Stadfest identiteten din";
 "ThisOperationIsNotAllowedOnThisAccount" = "This operation is not allowed on this account";
 "AnErrorOccurredWhileTryingToLockTheCurrentUser" = "An error occurred while trying to lock the current user";
@@ -908,13 +908,13 @@
 "ShowMore" = "Vis meir";
 "ShowLess" = "Vis mindre";
 "ItemNameX" = "Elementnamn, %1$@";
-"OwnerX" = "Eigar, %1$@";
+"OwnerX" = "Owner, %1$@";
 "VaultX" = "Kvelv, %1$@";
 /* VoiceOver accessibility label for a collection the item belongs to. */
-"CollectionX" = "Samling, %1$@";
+"CollectionX" = "Collection, %1$@";
 /* VoiceOver accessibility label for a shared folder the item belongs to. */
 "SharedFolderX" = "Delt mappe, %1$@";
-"FolderX" = "Mappe, %1$@";
+"FolderX" = "Folder, %1$@";
 "MyFolderX" = "My folder, %1$@";
 "ItemXOfY" = "Element %1$@ av %2$@";
 "ViewRecordedLogs" = "Vis registrerte loggar";
@@ -1085,6 +1085,7 @@
 "ArchivingItemsIsAPremiumFeatureDescriptionLong" = "Å arkivere element er ein Premium-funksjon. Den noverande planen din gir ikkje tilgang til denne funksjonen.";
 "AddingAttachmentsIsAPremiumFeatureDescriptionLong" = "Å leggje ved vedlegg er ein Premium-funksjon. Den noverande planen din gir ikkje tilgang til denne funksjonen.";
 "UpgradeToPremium" = "Oppgrader til Premium";
+"ExplorePremium" = "Explore Premium";
 "ThisItemIsArchived" = "Dette elementet er arkivert.";
 "YourPremiumSubscriptionEnded" = "Premium-abonnementet ditt er avslutta";
 "YourPremiumSubscriptionEndedArchiveDescriptionLong" = "For å få tilgang til arkivet ditt att, start Premium-abonnementet på nytt. Viss du redigerer detaljar for eit arkivert element før du startar på nytt, vil det bli flytta tilbake til kvelvet.";
@@ -1308,3 +1309,5 @@
 "ForYourSecurityDontShareOrSendDescriptionLong" = "Av omsyn til sikkerheita, ikkje del eller send denne fila over usikre kanalar (til dømes e-post), og slett ho når du er ferdig.";
 /* Primary button on the generator screen that opens the add login screen, prefilled with the generated value. */
 "CreateLogin" = "Create login";
+/* Message on the set up unlock screen during account setup, when only biometric unlock is offered. */
+"SetUpBiometricsToQuicklyAccessDescriptionLong" = "Set up biometrics to quickly access your vault and autofill your logins. Go to Settings for additional unlock options.";
